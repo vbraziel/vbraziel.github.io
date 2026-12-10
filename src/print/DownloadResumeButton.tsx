@@ -21,9 +21,9 @@ export function DownloadResumeButton(props: { class?: string; onClick?: () => vo
         props.onClick?.();
         printResume();
       }}
-      aria-label="Export resume as PDF (opens print dialog, choose Save as PDF)"
+      aria-label="Print or save resume as PDF (opens the print dialog)"
     >
-      Export PDF
+      Print / Save PDF
     </button>
   );
 }
