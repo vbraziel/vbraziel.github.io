@@ -1,4 +1,5 @@
 import { createSignal, onMount, onCleanup, For } from "solid-js";
+import { DownloadResumeButton } from "../print/DownloadResumeButton";
 
 const navLinks = [
   { href: "#about", label: "About" },
@@ -96,6 +97,7 @@ export function Nav() {
               </a>
             )}
           </For>
+          <DownloadResumeButton />
         </div>
 
         {/* Mobile menu button */}
@@ -161,6 +163,7 @@ export function Nav() {
               </a>
             )}
           </For>
+          <DownloadResumeButton onClick={() => setMenuOpen(false)} />
         </div>
       )}
 

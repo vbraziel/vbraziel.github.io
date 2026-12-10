@@ -1,5 +1,6 @@
 import { For } from "solid-js";
 import { resume } from "../data/resume";
+import { DownloadResumeButton } from "../print/DownloadResumeButton";
 
 export function Hero() {
   return (
@@ -103,6 +104,7 @@ export function Hero() {
             </a>
           )}
         </For>
+        <DownloadResumeButton class="resume-btn resume-btn-hero" />
       </div>
 
       {/* Scroll indicator */}
