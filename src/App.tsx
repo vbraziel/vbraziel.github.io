@@ -7,6 +7,7 @@ import { Skills } from "./components/Skills";
 import { Credentials } from "./components/Credentials";
 import { Contact } from "./components/Contact";
 import { buildJsonLd } from "./data/resume";
+import { PrintResume } from "./print/PrintResume";
 
 export function App() {
   onMount(() => {
@@ -52,7 +53,7 @@ export function App() {
 
     // Observe all section children (stagger via CSS animation-delay)
     document
-      .querySelectorAll("section > *:not(style)")
+      .querySelectorAll("main section > *:not(style)")
       .forEach((el, i) => {
         el.classList.add("reveal");
         (el as HTMLElement).style.animationDelay = `${i * 0.06}s`;
@@ -109,6 +110,8 @@ export function App() {
         <Credentials />
         <Contact />
       </main>
+
+      <PrintResume />
     </>
   );
 }
