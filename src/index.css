@@ -345,7 +345,7 @@ a:hover {
   }
 }
 
-/* ── Resume PDF button ── */
+/* ── Export PDF button (nav) ── */
 .resume-btn {
   background: none;
   border: 1px solid var(--color-accent);
@@ -369,10 +369,6 @@ a:hover {
 .resume-btn:focus-visible {
   outline: 2px solid var(--color-saber);
   outline-offset: 2px;
-}
-.resume-btn-hero {
-  font-size: 0.78rem;
-  letter-spacing: 0.06em;
 }
 
 /* ── Printable resume: hidden on screen, the only thing printed ── */
