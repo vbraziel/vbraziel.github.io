@@ -168,7 +168,7 @@ export function Nav() {
       )}
 
       <style>{`
-        @media (max-width: 640px) {
+        @media (max-width: 760px) {
           .desktop-nav { display: none !important; }
           .mobile-menu-btn { display: block !important; }
         }
