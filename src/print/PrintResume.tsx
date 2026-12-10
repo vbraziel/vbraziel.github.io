@@ -72,9 +72,12 @@ export function PrintResume() {
           <h2>Education</h2>
           <For each={resume.credentials.education}>
             {(edu) => (
-              <div class="pr-row pr-compact">
-                <span>{edu.degree}</span>
-                <span>{edu.institution}</span>
+              <div class="pr-compact">
+                <div class="pr-row">
+                  <span>{edu.degree}</span>
+                  <span>{edu.year ?? ""}</span>
+                </div>
+                <div class="pr-sub">{edu.institution}</div>
               </div>
             )}
           </For>

@@ -98,7 +98,7 @@ export function Credentials() {
                       "margin-top": "0.25rem",
                     }}
                   >
-                    {edu.institution}
+                    {edu.year ? `${edu.institution} · ${edu.year}` : edu.institution}
                   </p>
                 </li>
               )}

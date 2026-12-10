@@ -23,6 +23,7 @@ export interface Credential {
 export interface Education {
   degree: string;
   institution: string;
+  year?: number;
   link: string | null;
 }
 
@@ -142,7 +143,8 @@ export const resume = {
       },
       {
         degree: "Associate of Applied Science — Computing Technology",
-        institution: "2019",
+        institution: "Thomas Edison State University",
+        year: 2019,
         link: "https://acrobat.adobe.com/link/track?uri=urn:aaid:scds:US:327557ed-fb61-3c4f-98b2-ce49c6757573",
       },
     ] as Education[],
@@ -204,6 +206,8 @@ export function buildJsonLd(): Record<string, unknown> {
         "@type": "EducationalOccupationalCredential",
         credentialCategory: "degree",
         name: ed.degree,
+        recognizedBy: { "@type": "CollegeOrUniversity", name: ed.institution },
+        ...(ed.year ? { dateCreated: String(ed.year) } : {}),
       })),
       ...resume.credentials.certifications.map((c) => ({
         "@type": "EducationalOccupationalCredential",
